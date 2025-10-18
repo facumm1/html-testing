@@ -1,0 +1,29 @@
+.navigation-container1 {
+  display: contents;
+}
+ 
+.navigation-container2 {
+  display: none;
+}
+ 
+.navigation-container3 {
+  display: contents;
+}
+ 
+.navigation-container4 {
+  display: none;
+}
+ 
+.navigation-container5 {
+  display: contents;
+}
+ 
+.navigation-navigationtoggle-icon1 {
+  display: block;
+  transition: all 0.3s var(--animation-curve-primary);
+}
+ 
+.navigation-navigationtoggle-icon2 {
+  display: block;
+  transition: all 0.3s var(--animation-curve-primary);
+}
